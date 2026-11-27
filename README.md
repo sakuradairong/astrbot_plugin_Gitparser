@@ -15,7 +15,7 @@ AstrBot 插件，自动检测消息中的 GitHub 链接，解析仓库和 Releas
 🇨🇳 这是一个使用 Python 开发的轻量级 GitHub 链接解析工具。
 📝 A lightweight GitHub link parser
 🔗 https://github.com/owner/repo
-⭐ 1,234  🍴 56  👁 1,234  ❗ 3
+⭐ 1,234  🍴 56  👁 12  ❗ 3
 🔤 Python  📅 Updated 2026-05-14  📆 Created 2026-01-01
 🔓 MIT
 ```
@@ -53,6 +53,8 @@ git clone https://github.com/sakuradairong/astrbot_plugin_Gitparser
 1. 访问 [GitHub Settings > Developer settings > Personal access tokens](https://github.com/settings/tokens)
 2. 创建 Token 时不需勾选任何权限（仅用于提升速率限制）
 3. 将生成的 Token 填入插件配置
+
+插件只会展示公开仓库和已发布的 Release。配置 Token 时，查询 Release 会额外请求一次仓库信息，以确认其可见性。
 
 ## 使用
 
